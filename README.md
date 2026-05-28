@@ -6,7 +6,7 @@ A small example showing how to integrate payments with Circle AppKit.
 
 - Node.js installed
 - A `.env` file in the project root
-- `tsx` installed via `npm install`
+- `dependencies` installed via `npm install`
 
 ## Environment Variables
 
