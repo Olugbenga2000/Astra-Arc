@@ -10,10 +10,10 @@ A small example showing how to integrate payments with Circle AppKit.
 
 ## Environment Variables
 
-Create a `.env` file and add the required values.
+Create a `.env` file and add the required values
 
 ```env
-PRIVATE_KEY=<PRIVATE_KEY>
+PRIVATE_KEY=<PRIVATE_KEY> # if connecting w/ private key
 RECIPIENT_ADDRESS=<RECIPIENT_ADDRESS>
 ```
 
